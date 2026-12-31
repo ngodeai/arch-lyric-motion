@@ -1,0 +1,18 @@
+# Node cache / deps
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Render caches & build output
+*.cache/
+chunks/
+qa-preview/
+qa-final/
+dist/
+
+# Local secrets / inputs that must never be committed
+*.env
+.env.*
+config.local.json
