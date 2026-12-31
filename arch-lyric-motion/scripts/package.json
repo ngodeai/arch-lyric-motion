@@ -1,0 +1,6 @@
+{
+  "name": "arch-lyric-motion-renderer",
+  "private": true,
+  "type": "module",
+  "dependencies": {"@napi-rs/canvas": "^0.1.80"}
+}
